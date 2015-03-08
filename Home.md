@@ -23,7 +23,7 @@ data: `{}`
 success result: `{"message": "You are logged out", "success": true}`   
 **Access:** authenticated user  
 
-### /v1/user/signup/<hash>/  
+### /v1/user/signup/(hash)/  
 **Methods:** POST  
 **Examples:**  
 url: https://api.trackseats.info/v1/user/signup/<hash>/  
@@ -32,7 +32,7 @@ data: `{"password": "test"}`
 success result: `{"success": true, "message": "User has been registered"}`  
 **Access:** any  
 
-### /v1/user/invite/<email>/  
+### /v1/user/invite/(email)/  
 **Methods:** POST  
 **Examples:**   
 url: https://api.trackseats.info/v1/user/invite/test@test.ts/  
