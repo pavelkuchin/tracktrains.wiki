@@ -26,7 +26,7 @@ success result: `{"message": "You are logged out", "success": true}`
 ### /v1/user/signup/(hash)/  
 **Methods:** POST  
 **Examples:**  
-url: https://api.trackseats.info/v1/user/signup/<hash>/  
+url: https://api.trackseats.info/v1/user/signup/fmcivnt4985xxmpxavtih5yrc39r3vcxroht4v/  
 headers: `Content-Type=application/json`  
 data: `{"password": "test"}`  
 success result: `{"success": true, "message": "User has been registered"}`  
